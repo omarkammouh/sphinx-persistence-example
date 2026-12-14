@@ -9,7 +9,7 @@ Read the book online: <https://omarkammouh.github.io/sphinx-persistence-example/
 Each page shows one feature of the extension and tells the reader what to try.
 
 - Saving form fields, live code, quiz answers and hand-made HTML activities.
-- Export, Import and Reset in a menu behind a disk icon in the page header.
+- Export, Import and Reset in a menu behind a progress icon in the page header.
 - The progress controls: a checkbox at the end of each page, circles in the sidebar that readers click to mark a page as done, "Mark as done" and "Reset" after each learning activity, and checkboxes on the parts of a long page.
 - A small picture of each button and checkbox next to the text that explains it.
 - Every setting, with switches on the Settings page that let a reader turn the progress controls on and off in their own browser.

@@ -1,12 +1,12 @@
 # Quiz answers
 
-The extension saves answers to questions made with [TeachBooks-Questions](https://github.com/TeachBooks/TeachBooks-Questions). It saves the options a reader picked in a multiple-choice question and what they typed in a short-answer field.
+The extension saves answers to questions made with [TeachBooks-Questions](https://github.com/TeachBooks/TeachBooks-Questions). It saves the options a reader picked in a multiple-choice question, what they typed in a short-answer field, and the feedback they got after Submit answer(s).
 
 ## Try it
 
 1. Pick an answer in each multiple-choice question below, and type an answer in the two short-answer questions.
 2. Reload the page. Your answers are selected again.
-3. In the questions with a **Submit answer(s)** button, press it to see the feedback. The extension does not save the feedback, so you press the button again after a reload.
+3. In the questions with a **Submit answer(s)** button, press it to see the feedback. Reload the page: the feedback is still there. Press **Try again** and reload: the question stays empty.
 
 :::{question} Single choice
 :type: multiple-choice
@@ -60,6 +60,6 @@ M[2*x] Type the derivative of $x^2$ with respect to $x$.
 
 ## How it works
 
-TeachBooks-Questions does not use ordinary form fields for its choices. It marks a picked option with a CSS class, and it uses a special math field for math answers. So the extension has a separate part for these questions. It saves the picked options and the typed math for each question, and puts them back when the page loads.
+TeachBooks-Questions does not use ordinary form fields for its choices. It marks a picked option with a CSS class, and it uses a special math field for math answers. So the extension has a separate part for these questions. It saves the picked options, the typed answers and the feedback for each question, and puts them back when the page loads.
 
 Turn this part off with `persistence_questions: false`.

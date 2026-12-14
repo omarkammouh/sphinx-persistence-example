@@ -58,7 +58,7 @@ The table lists every setting. Saving and the menu with Export, Import and Reset
 | `persistence_questions` | `true` | Saves TeachBooks-Questions answers. |
 | `persistence_activities` | `true` | Saves HTML activities. |
 | `persistence_activity_exclude_ids` | `[]` | Lists the ids of HTML activities that should never be saved, such as timed games. |
-| `persistence_toolbar` | `true` | Shows a menu with Export, Import and Reset behind a disk icon in the page header. |
+| `persistence_toolbar` | `true` | Shows a menu with Export, Import and Reset behind a progress icon in the page header. |
 | `persistence_page_checkbox` | `false` | Adds a "Mark this section as complete" checkbox at the end of every page. |
 | `persistence_sidebar_ticks` | `false` | Adds a circle next to every page in the sidebar. The reader clicks it to mark the page as done, and it shows a tick when the page is done. |
 | `persistence_activity_checkboxes` | `false` | Adds a "Mark as done" checkbox after every learning activity. |

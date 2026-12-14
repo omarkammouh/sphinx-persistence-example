@@ -13,7 +13,7 @@ Each item below was tested in a TeachBooks book: the item was filled in or click
 | Dropdown lists, also with several choices | Drag-and-drop moves in an HTML activity |
 | Sliders, number, date and colour fields | Canvas animations and games, on purpose: they start again |
 | Code edited in live code cells | The output of code cells: run the cell again to see it |
-| TeachBooks-Questions answers: single choice, several choices, text and math answers | The feedback after a quiz answer: press Check again |
+| TeachBooks-Questions answers: single choice, several choices, text and math answers, and the feedback after Submit answer(s) (feedback tested for several-choice and text questions, December 2026) | |
 | HTML activities that the reader works with by clicking, also when the activity shuffles its items on each load | Which tab of a tab set is open, and whether a dropdown (`{dropdown}`) is open |
 | "Mark as done" checkboxes, the page checkbox and the sidebar circles | |
 
@@ -40,4 +40,4 @@ Pages do not mix, because the extension saves each page under its own path. A bo
 
 ## Theme
 
-The extension is built for books that use the TeachBooks or sphinx-book-theme page layout. The menu with Export, Import and Reset goes into that theme's page header. With another theme, the disk icon floats in the bottom-right corner of the page, and the progress controls do not appear.
+The extension is built for books that use the TeachBooks or sphinx-book-theme page layout. The menu with Export, Import and Reset goes into that theme's page header. With another theme, the progress icon appears at the very end of the page, and the progress controls do not appear.
